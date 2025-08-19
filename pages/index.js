@@ -9,7 +9,7 @@ export default function Home() {
         <title>{siteTitle}</title>
       </Head>
       <section className={utilStyles.headingMd}>
-        <p>Hello I am Glenn Peña. I am a software Engineer and an Educator</p>
+        <p>Hello I am Glenn Peña. I am a software Engineer and an Educator.  In five years, I see myself as a more advanced and helpful version of myself.</p>
         <p>
           (This is a sample website - you’ll be building a site like this on{' '}
           <a href="https://nextjs.org/learn">our Next.js tutorial</a>.)
